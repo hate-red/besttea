@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 210" fill="none">
+  <defs>
+    <linearGradient id="edge" x2="1" y2=".12" gradientUnits="objectBoundingBox">
+      <stop stop-color="#523631"/><stop offset=".46" stop-color="#a16253"/><stop offset="1" stop-color="#c38164"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a35454"/><stop offset=".56" stop-color="#c47769"/><stop offset="1" stop-color="#e3a072"/>
+    </linearGradient>
+    <pattern id="sprockets" width="19" height="9" patternUnits="userSpaceOnUse">
+      <path d="M5 1h8v6H5z" fill="#241b1a"/>
+    </pattern>
+    <pattern id="lines" width="4" height="3" patternUnits="userSpaceOnUse">
+      <path d="M0 2.5h4" stroke="#2e1f1d" stroke-width=".6" opacity=".33"/>
+    </pattern>
+    <g id="frame">
+      <path d="M0 0h150v82H0z" fill="url(#sky)"/>
+      <circle cx="99" cy="28" r="14" fill="#efb287"/>
+      <path d="m0 47 20-7 12 4 25-16 24 16 22-8 22 17 25-14v43H0z" fill="#955557"/>
+      <path d="m0 56 24-5 25 7 28-14 16 9 19-17 18 13 20-11v44H0z" fill="#733f46"/>
+      <path d="m0 66 23-5 16 8 33-9 12 4 29-8 18 4 19-7v29H0z" fill="#4e3238"/>
+      <path d="m0 74 28-3 15 3 21-4 26 3 32-6 28 1v14H0z" fill="#312529"/>
+      <path d="M0 0h150v82H0z" fill="url(#lines)"/>
+    </g>
+  </defs>
+  <g transform="translate(0 1) rotate(13 265 109)" opacity=".34">
+    <path d="M-30 58h620v105H-30z" fill="#3a2526" stroke="#995d57"/>
+    <path d="M-30 63h620v9H-30zm0 90h620v9H-30z" fill="url(#sprockets)"/>
+    <path d="M-35 77H99v71H-35zm148 0h134v71H113zm148 0h134v71H261zm148 0h134v71H409z" stroke="#925956" fill="#5a3839"/>
+  </g>
+  <g transform="rotate(-13 280 108)">
+    <path d="M-50 37h650v128H-50z" fill="#201917" stroke="url(#edge)" stroke-width="1.6"/>
+    <path d="M-50 38h650v16H-50zm0 107h650v19H-50z" fill="url(#edge)" opacity=".76"/>
+    <path d="M-50 45h650v9H-50zm0 107h650v9H-50z" fill="url(#sprockets)"/>
+    <use href="#frame" x="-45" y="58"/><use href="#frame" x="111" y="58"/>
+    <use href="#frame" x="267" y="58"/><use href="#frame" x="423" y="58"/>
+    <path d="M-50 142h650" stroke="#9b6757" opacity=".6"/>
+  </g>
+</svg>

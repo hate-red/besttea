@@ -1,0 +1,20 @@
+# Keep training artifacts and the multi-GB catalog out of the image.
+*
+!pyproject.toml
+!uv.lock
+!alembic.ini
+!app/
+!app/**
+!ml/
+ml/*
+!ml/__init__.py
+!ml/config.py
+!ml/dataset.py
+!ml/rankers/
+!ml/rankers/*.py
+!ml/autoencoders/
+!ml/autoencoders/*.py
+!ml/pretrained/
+!ml/pretrained/*.pth
+**/__pycache__
+**/*.py[cod]
